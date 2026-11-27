@@ -220,6 +220,18 @@
     .definition-item:last-child { margin-bottom: 0; }
     .definition-item strong { color: var(--navy); }
 
+    .guide-card {
+      margin-top: 2rem; background: var(--white); border: 1px solid var(--border); border-radius: 14px;
+      padding: 1.75rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;
+    }
+    .guide-card-text h4 { font-size: 1rem; font-weight: 600; color: var(--navy); margin-bottom: 0.35rem; }
+    .guide-card-text p { font-size: 0.88rem; color: var(--muted); }
+    .guide-card a.btn-guide {
+      display: inline-flex; align-items: center; gap: 0.5rem; background: var(--teal-lt); color: var(--white);
+      font-weight: 600; font-size: 0.88rem; text-decoration: none; padding: 0.7rem 1.4rem; border-radius: 10px;
+      white-space: nowrap; transition: background 0.2s;
+    }
+    .guide-card a.btn-guide:hover { background: var(--teal); }
     .coa-link {
       display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 2rem;
       background: var(--white); border: 1px solid var(--border); border-radius: 10px;
@@ -379,6 +391,14 @@
     <span class="section-label">IVT Protocol</span>
     <h2 class="section-title">Suggested <em>IVT protocol.</em></h2>
     <p class="section-desc">Assemble the following reaction at room temperature. The volumes can be scaled according to the application.</p>
+    <div class="guide-card">
+      <div class="guide-card-text">
+        <h4>T7 RNA Synthesis Kit User Guide</h4>
+        <p>Full protocol, reagent volumes and troubleshooting tips (PDF).</p>
+      </div>
+      <a class="btn-guide" href="t7-rna-synthesis-kit-user-guide.pdf" target="_blank" rel="noopener">📄 Download user guide</a>
+    </div>
+    <div style="height:1.5rem"></div>
     <div class="protocol-table-wrap">
       <table class="protocol-table">
         <tr><th>Component</th><th>Recommended amount or volume</th></tr>
